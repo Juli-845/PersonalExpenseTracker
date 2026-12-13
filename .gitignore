@@ -1,0 +1,14 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal expense data
+expenses.csv
+
+# Environment variables
+.env
