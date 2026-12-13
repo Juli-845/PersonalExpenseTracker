@@ -4,16 +4,6 @@ import os
 
 print("\nproject set up process completed successfully!")
 
-# data = {
-#     "Date": ["2026-12-01", "2026-12-02", "2026-12-03"],
-#     "Category": ["Food", "Travel", "Shopping"],
-#     "Description": ["Lunch", "Bus fare", "Notebook"],
-#     "Amount": [120, 40, 150]
-# }
-
-# df = pd.DataFrame(data)
-
-# print(df)
 
 FILE_NAME = "expenses.csv"
 
@@ -48,5 +38,27 @@ df.to_csv(FILE_NAME, index=False)
 print("Expense added successfully!")
 
 #Display expense
-print("Your Expense:")
+print("Expense:")
 print(df)
+
+# Convert Amount column into NumPy array
+amounts = df["Amount"].to_numpy()
+
+# Total expense
+total = np.sum(amounts)
+
+# Average expense
+average = np.mean(amounts)
+
+# Highest expense
+highest = np.max(amounts)
+
+# Lowest expense
+lowest = np.min(amounts)
+
+print("\n===== EXPENSE SUMMARY =====")
+
+print("Total Expense: ₹", total)
+print("Average Expense: ₹", average)
+print("Highest Expense: ₹", highest)
+print("Lowest Expense: ₹", lowest)
