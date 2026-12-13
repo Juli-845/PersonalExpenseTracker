@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Expense Tracker
 
 A beginner-friendly Python project to track and analyze
@@ -49,3 +50,6 @@ daily expenses using NumPy and Pandas.
 # Author
 
 Juli
+=======
+# PersonalExpenseTracker
+>>>>>>> 77891ab8648b1b4054a30a6e08799faffa981b81
